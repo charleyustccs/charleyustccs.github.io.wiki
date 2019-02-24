@@ -22,5 +22,4 @@
 
 ## 效果
 目前的首页
-![](/assets/img/web_index.png)
-
+![](https://github.com/charleyustccs/charleyustccs.github.io/wiki/assets/img/web_index.png)
